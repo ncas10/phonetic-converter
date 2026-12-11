@@ -1,25 +1,5 @@
 
 :root {
-  color-scheme: light;
-  --navy: #172554;
-  --blue: #2563eb;
-  --bg: #f3f6fb;
-  --text: #172033;
-  --muted: #64748b;
-  --panel: #ffffff;
-  --input-bg: #ffffff;
-  --border: #cbd5e1;
-  --secondary-bg: #e8eef8;
-  --secondary-text: #1e293b;
-  --output-bg: #f0fdf4;
-  --output-border: #bbf7d0;
-  --output-title: #166534;
-  --item-bg: #f8fafc;
-  --item-border: #e2e8f0;
-  --item-letter: #1d4ed8;
-}
-
-body.dark-mode {
   color-scheme: dark;
   --navy: #0f172a;
   --blue: #3b82f6;
@@ -52,14 +32,13 @@ body {
   display: grid;
   place-items: center;
   padding: 24px;
-  transition: background 0.25s, color 0.25s;
 }
 
 .app {
   width: min(760px, 100%);
   background: var(--panel);
   border-radius: 20px;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, .15);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .35);
   overflow: hidden;
 }
 
